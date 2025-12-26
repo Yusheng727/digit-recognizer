@@ -1,0 +1,32 @@
+# 默认忽略的文件
+/shelf/
+/workspace.xml
+
+pycache/
+*.py[cod]
+
+Virtual Environment
+
+venv/
+.venv/
+env/
+.env
+
+Large Data Files (数据文件通常很大，不提交)
+
+data/*.csv
+*.csv
+
+IDE settings (你的编辑器配置，别人不需要)
+
+.idea/
+.vscode/
+
+OS generated files (操作系统垃圾文件)
+
+.DS_Store
+Thumbs.db
+
+Large model files (模型权重如果太大也可以忽略)
+
+models/*.pth
